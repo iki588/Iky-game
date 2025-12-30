@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tebak Hewan '90s</title>
+    <link rel="manifest" href="manifest.json">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="game-screen">
+        <div class="ui-bar">
+            <div>LV:<span id="level-display">1</span></div>
+            <div>SC:<span id="score">0</span></div>
+            <div>💡:<span id="hint-display">3</span></div>
+            <div id="lives">❤️❤️❤️</div>
+        </div>
+        <div class="main-area">
+            <div class="character">🐵</div>
+            <div class="dialog-box" id="question-text">Memuat...</div>
+        </div>
+        <div class="answer-slots" id="answer-slots"></div>
+        <div class="options-area" id="options-container"></div>
+        <button id="btn-hint" class="btn-hint">💡 PAKAI BANTUAN</button>
+        <div id="feedback-msg" class="feedback hidden"></div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // DAFTARKAN OFFLINE MODE
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                .then(() => console.log("Mode Offline Aktif!"));
+            });
+        }
+    </script>
+</body>
+</html>

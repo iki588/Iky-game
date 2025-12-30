@@ -1,0 +1,9 @@
+{
+  "name": "Tebak Hewan 90s",
+  "short_name": "Hewan90s",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#111",
+  "theme_color": "#4facfe",
+  "icons": [{ "src": "https://img.icons8.com/color/512/monkey.png", "sizes": "512x512", "type": "image/png" }]
+}
